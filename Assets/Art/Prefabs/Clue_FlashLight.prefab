@@ -284,6 +284,7 @@ GameObject:
   - component: {fileID: 6203152458450951382}
   - component: {fileID: 7268818825784060154}
   - component: {fileID: 849890841938371350}
+  - component: {fileID: 4795030476075661711}
   m_Layer: 0
   m_Name: Clue_FlashLight
   m_TagString: Untagged
@@ -345,6 +346,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ClueItem
   clueDetails: You found a Flashlight! Use this tool to help you navigate the Museum.
+  isFlashlightClue: 0
 --- !u!108 &6203152458450951382
 Light:
   m_ObjectHideFlags: 0
@@ -451,3 +453,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 66d1f2393d0292544a26f67ff040ef8f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FlashlightPickup
+--- !u!114 &4795030476075661711
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7747085114559113697}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4e48a17f16cda74f8ba935e9e4e3aeb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FlashlightBattery
+  maxBattery: 100
+  currentBattery: 100
+  drainPerSecond: 5

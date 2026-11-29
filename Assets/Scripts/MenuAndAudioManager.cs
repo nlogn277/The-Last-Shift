@@ -22,7 +22,7 @@ public class MenuAndAudioManager : MonoBehaviour
     {
         ShowMainMenu();
 
-        if (musicSource != null)
+        if (musicSource != null) //If there is a music source run the code below.
         {
             savedVolume = musicSource.volume;
             if (volumeSlider != null) volumeSlider.value = savedVolume;
@@ -30,11 +30,11 @@ public class MenuAndAudioManager : MonoBehaviour
         }
     }
 
-    // --- Screen Navigation ---
+    // Screen Navigation
     public void ShowMainMenu()
     {
         openedFromPause = false;
-        mainMenuPanel.SetActive(true);
+        mainMenuPanel.SetActive(true); //Activates the main menu panel on startup.
         if (pausePanel != null) pausePanel.SetActive(false);
         optionsPanel.SetActive(false);
         audioPanel.SetActive(false);
@@ -75,19 +75,21 @@ public class MenuAndAudioManager : MonoBehaviour
         }
     }
 
+    //Hides Options Panel and shows Audio Panel.
     public void ShowAudio()
     {
         optionsPanel.SetActive(false);
         audioPanel.SetActive(true);
     }
 
+    //Hides Options Panel and shows Keybinds Panel.
     public void ShowKeybinds()
     {
         optionsPanel.SetActive(false);
         keybindsPanel.SetActive(true);
     }
 
-    // --- Audio Controls ---
+    // Audio Controls
     public void SetVolume(float value)
     {
         if (musicSource == null) return;
