@@ -118,7 +118,7 @@ Transform:
   m_GameObject: {fileID: 8212223246395822412}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 5, y: 0, z: 9}
+  m_LocalPosition: {x: 0, y: 1, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -187,6 +187,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ClueItem
   clueDetails: "Eli\u2019s key card, snapped in half. Without it, the storage door won\u2019t open from inside."
+  isFlashlightClue: 0
 --- !u!1 &8852871469452445335
 GameObject:
   m_ObjectHideFlags: 0

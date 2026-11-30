@@ -2008,7 +2008,7 @@ Camera:
     height: 1
   near clip plane: 0.3
   far clip plane: 1000
-  field of view: 21
+  field of view: 70.1
   orthographic: 0
   orthographic size: 5
   m_Depth: -1
@@ -2098,7 +2098,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CameraFollow
   player: {fileID: 0}
-  offset: {x: 0, y: 4, z: -8}
+  offset: {x: 0, y: 5, z: -7}
   Speed: 3
 --- !u!1 &333475435
 GameObject:
@@ -3962,6 +3962,11 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 724402727}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &725591958 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8212223246395822412, guid: e9c3fa1c810e351478add8bb29283178, type: 3}
+  m_PrefabInstance: {fileID: 8906379477700220701}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &729750570
 GameObject:
   m_ObjectHideFlags: 0
@@ -5336,6 +5341,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2112396785}
     m_Modifications:
+    - target: {fileID: 3111260433986543505, guid: 23a909115e74ae443b2ab9419268ae45, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3111260433986543505, guid: 23a909115e74ae443b2ab9419268ae45, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3111260433986543505, guid: 23a909115e74ae443b2ab9419268ae45, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7779197884542231599, guid: 23a909115e74ae443b2ab9419268ae45, type: 3}
       propertyPath: m_Name
       value: Crate_C
@@ -6097,7 +6114,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -6.0343933, y: 8}
+  m_AnchoredPosition: {x: -6.034363, y: 8}
   m_SizeDelta: {x: -129.1616, y: -96.108}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1058650162
@@ -11983,6 +12000,59 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2078819450}
   m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &2083709219
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2083709220}
+  - component: {fileID: 2083709221}
+  m_Layer: 0
+  m_Name: CrateSearchManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2083709220
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2083709219}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2083709221
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2083709219}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 68f27e7e60979ec43ae6b24a2e6a318d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CrateSearch
+  crates:
+  - {fileID: 668370713}
+  - {fileID: 1615944311}
+  - {fileID: 1017389393}
+  keyCardCrate: {fileID: 1017389393}
+  keyCard: {fileID: 725591958}
+  reachDistance: 3
+  openAngle: 100
+  openSpeed: 2
 --- !u!1 &2112396784
 GameObject:
   m_ObjectHideFlags: 0
@@ -12669,3 +12739,4 @@ SceneRoots:
   - {fileID: 192134957}
   - {fileID: 743546179}
   - {fileID: 1910413943}
+  - {fileID: 2083709220}
