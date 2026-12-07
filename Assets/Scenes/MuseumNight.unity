@@ -12555,6 +12555,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Museum
       objectReference: {fileID: 0}
+    - target: {fileID: 3492113293610051603, guid: 4bbbf51738a84a8428c68d3a069c2f16, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 4491842994985382910, guid: 4bbbf51738a84a8428c68d3a069c2f16, type: 3}
       propertyPath: m_IsTrigger
       value: 1
