@@ -572,7 +572,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
   m_Material: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
+  m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
@@ -2082,8 +2082,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5b25681fe2e9654189b93812fc46b0c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StorageDoor
-  endingText: Case solved! The storage door shut behind Eli and his card snapped. He's safe, and very Hungry
+  endingText: Case solved! The storage door shut behind Eli and his key card snapped. He's safe, and very hungry.
   lockedText: The door is locked. Find all 5 clues first.
+  doorAnimator: {fileID: 1696817835}
 --- !u!1 &330585543
 GameObject:
   m_ObjectHideFlags: 0
@@ -6251,7 +6252,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -6.034363, y: 8}
+  m_AnchoredPosition: {x: -6.034424, y: 8}
   m_SizeDelta: {x: -129.1616, y: -96.108}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1058650162
@@ -9926,6 +9927,11 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1695410398}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!95 &1696817835 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 231281903726304084, guid: 4bbbf51738a84a8428c68d3a069c2f16, type: 3}
+  m_PrefabInstance: {fileID: 2328051510369695100}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1698547466
 GameObject:
   m_ObjectHideFlags: 0
